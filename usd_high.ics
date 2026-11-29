@@ -1,4 +1,10 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DURATION:PT30M
+DTSTART:20261204T133000Z
+SUMMARY:🔴 Average Hourly Earnings m/m | Non-Farm Employment Change | Unemployment Rate (USD)
+UID:1135e6e3-58e0-4dc4-8e36-2427b2f4accb@1135.org
+END:VEVENT
 END:VCALENDAR
