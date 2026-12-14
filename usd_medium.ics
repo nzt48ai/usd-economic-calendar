@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 DURATION:PT30M
-DTSTART:20261218T150000Z
-SUMMARY:🟠 Revised UoM Consumer Sentiment | Revised UoM Inflation Expectations (USD)
-UID:205ad61c-ed04-45d7-95e9-e1e14e3ad303@205a.org
+DTSTART:20261217T133000Z
+SUMMARY:🟠 Philly Fed Manufacturing Index (USD)
+UID:1c66e396-672a-44dc-a91c-d45dab2e7900@1c66.org
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT30M
-DTSTART:20261217T133000Z
-SUMMARY:🟠 Philly Fed Manufacturing Index (USD)
-UID:a070365b-a657-4e7d-b8da-c09a82b79078@a070.org
+DTSTART:20261218T150000Z
+SUMMARY:🟠 Revised UoM Consumer Sentiment | Revised UoM Inflation Expectations (USD)
+UID:175a31b7-ef7e-43ef-9f8b-b5dc839eef73@175a.org
 END:VEVENT
 END:VCALENDAR
